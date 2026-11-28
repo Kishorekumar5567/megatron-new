@@ -52,11 +52,11 @@ const Hero: React.FC = () => {
         }} />
         
         {/* Curved decorative lines (SVG) */}
-        <svg className="absolute top-0 right-0 w-full h-full opacity-30" style={{ zIndex: 0 }}>
-          <path d="M 70% -10% Q 80% 40% 110% 60%" stroke="rgba(255,255,255,0.15)" strokeWidth="1" fill="none" />
-          <path d="M 85% -10% Q 100% 50% 120% 90%" stroke="rgba(255,255,255,0.1)" strokeWidth="1" fill="none" />
-          <circle cx="85%" cy="20%" r="4" fill="rgba(255,255,255,0.2)" />
-          <circle cx="95%" cy="30%" r="2" fill="rgba(255,255,255,0.1)" />
+        <svg className="absolute top-0 right-0 w-full h-full opacity-30" viewBox="0 0 1000 1000" preserveAspectRatio="xMaxYMin slice" style={{ zIndex: 0 }}>
+          <path d="M 700 -100 Q 800 400 1100 600" stroke="rgba(255,255,255,0.15)" strokeWidth="2" fill="none" />
+          <path d="M 850 -100 Q 1000 500 1200 900" stroke="rgba(255,255,255,0.1)" strokeWidth="2" fill="none" />
+          <circle cx="850" cy="200" r="10" fill="rgba(255,255,255,0.2)" />
+          <circle cx="950" cy="300" r="5" fill="rgba(255,255,255,0.1)" />
         </svg>
       </div>
 
