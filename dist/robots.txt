@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://megatrontechsolutions.great-site.net/sitemap.xml
