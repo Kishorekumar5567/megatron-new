@@ -304,6 +304,7 @@ const Contact: React.FC = () => {
           </div>
           <div className="w-full h-[400px] rounded-3xl overflow-hidden shadow-lg border border-slate-200">
             <iframe
+              title="Megatron Tech Solutions Udayarpalayam Office Location Map"
               src="https://maps.google.com/maps?q=Megatron+Tech+Solutions,+Udayarpalayam&t=&z=17&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"

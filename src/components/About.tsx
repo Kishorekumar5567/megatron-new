@@ -50,6 +50,10 @@ const About: React.FC = () => {
               <img 
                 src="/about.png" 
                 alt="Megatron Tech Solutions - Premium IT Products, Laptops and CCTV" 
+                width={1264}
+                height={840}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto group-hover:scale-105 transition-transform duration-700"
               />
             </div>

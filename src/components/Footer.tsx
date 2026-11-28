@@ -26,7 +26,7 @@ const Footer: React.FC = () => {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-6">Quick Links</h4>
+            <h3 className="text-white font-semibold mb-6">Quick Links</h3>
             <ul className="space-y-3 text-sm">
               <li><a href="#about" className="hover:text-blue-400 transition-colors">About Us</a></li>
               <li><a href="#services" className="hover:text-blue-400 transition-colors">Services & Capabilities</a></li>
@@ -36,7 +36,7 @@ const Footer: React.FC = () => {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-6">Contact</h4>
+            <h3 className="text-white font-semibold mb-6">Contact</h3>
             <ul className="space-y-3 text-sm">
               <li><a href="mailto:megatrontechsolutions2024@gmail.com" className="hover:text-blue-400 transition-colors">megatrontechsolutions2024@gmail.com</a></li>
               <li><a href="tel:+916383187434" className="hover:text-blue-400 transition-colors">+91 6383187434 (Official)</a></li>
@@ -45,7 +45,7 @@ const Footer: React.FC = () => {
           </div>
           
           <div>
-            <h4 className="text-white font-semibold mb-6">Location</h4>
+            <h3 className="text-white font-semibold mb-6">Location</h3>
             <address className="not-italic text-sm text-slate-400 space-y-1">
               <p>Kottai vasal Keelvithi,</p>
               <p>Udayarpalayam,</p>
