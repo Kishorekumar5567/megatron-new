@@ -12,7 +12,7 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <img 
-                src="/logo.png" 
+                src="./logo.png" 
                 alt="Megatron Tech Solutions Logo" 
                 className="w-10 h-10 object-cover rounded-xl shadow-sm border border-slate-700/50 bg-white"
               />

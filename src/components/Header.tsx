@@ -35,7 +35,7 @@ const Header: React.FC = () => {
           <div className="flex-shrink-0 flex items-center">
             <a href="#" className="flex items-center gap-2">
               <img 
-                src="/logo.png" 
+                src="./logo.png" 
                 alt="Megatron Tech Solutions Logo" 
                 className="w-10 h-10 object-cover rounded-xl shadow-sm border border-slate-200/50"
               />

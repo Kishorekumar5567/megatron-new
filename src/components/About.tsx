@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Network, Laptop, Camera, ShieldCheck, Printer } from 'lucide-react';
+import { Network } from 'lucide-react';
 
 const About: React.FC = () => {
   return (
@@ -48,7 +48,7 @@ const About: React.FC = () => {
             
             <div className="relative w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-slate-200 group">
               <img 
-                src="/about.png" 
+                src="./about.png" 
                 alt="Megatron Tech Solutions - Premium IT Products, Laptops and CCTV" 
                 width={1264}
                 height={840}
